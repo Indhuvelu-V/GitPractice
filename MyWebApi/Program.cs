@@ -18,6 +18,7 @@ var summaries = new[]
 {
     "Freezing", "Bracing", "Chilly", "Cool", "Mild", "Warm", "Balmy", "Hot", "Sweltering", "Scorching"
 };
+console.WriteLine("changed something")
 
 app.MapGet("/weatherforecast", () =>
 {

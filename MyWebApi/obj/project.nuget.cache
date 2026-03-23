@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "dgSpecHash": "BU1/1Yh40Ds=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\Indhu.V\\OneDrive - New American Funding\\Desktop\\GitPractice\\MyWebApi\\MyWebApi.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\Indhu.V\\.nuget\\packages\\microsoft.aspnetcore.openapi\\10.0.2\\microsoft.aspnetcore.openapi.10.0.2.nupkg.sha512",
+    "C:\\Users\\Indhu.V\\.nuget\\packages\\microsoft.openapi\\2.0.0\\microsoft.openapi.2.0.0.nupkg.sha512"
+  ],
+  "logs": []
+}
